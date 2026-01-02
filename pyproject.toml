@@ -1,0 +1,13 @@
+[project]
+name = "agentic-ai-system"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "openai==2.14.0",
+  "openai-agents==0.6.4",
+  "python-dotenv==1.2.1",
+]
+
+[tool.ruff]
+line-length = 88
+
